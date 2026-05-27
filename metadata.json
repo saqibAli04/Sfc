@@ -1,0 +1,6 @@
+{
+  "name": "Soomra FC",
+  "description": "Official admin templates, predictions, trivia, standings, and leaderboard tracking for Soomra FC's 2026 World Cup WhatsApp channel!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
